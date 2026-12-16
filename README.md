@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Rydenb)
+
+## 📈 GitHub Stats
+
+![Rydenb's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rydenb&show_icons=true&theme=default)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rydenb&layout=compact&theme=default)
